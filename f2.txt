@@ -1,2 +1,3 @@
 f2.txt in main
 updated f2.txt in branch2
+updated f2.txt in main
